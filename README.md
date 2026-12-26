@@ -6,8 +6,7 @@ Features
 - User Authentication: User registration and login.- Task Management: Create, view, update, and delete tasks.- Task Assignment: Assign tasks to other users.- Task Status Management: Change task status to Completed or Pending.- Task Filtering: Filter tasks by status or assigned user.
 Technologies Used
 - Python- Django- Django REST Framework- SQLite- HTML- CSS- JavaScript
-Project Structure
-task_management_api/│├── accounts/├── config/├── dashboard/│   ├── static/│   └── templates/├── tasks/│   └── migrations/│├── manage.py├── requirements.txt├── README.md└── .gitignore
+
 Installation and Setup
 1. Clone the repository
 git clone https://github.com/asmatalebi/task-management-api.gitcd task-management-api
